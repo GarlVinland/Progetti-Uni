@@ -1,0 +1,40 @@
+<section class="dashboard">
+    <h1>Dashboard</h1>
+    <h2>Published Reviews</h2>
+
+    <% if (reviews.length === 0) { %>
+        <p>No reviews to moderate</p>
+    <% } else { %>
+        <div class="reviews-list">
+            <% reviews.forEach(review => { %>
+                <% let cardClass = 'review-card'; %>
+                <% if (review.flag_count > 0) { %>
+                    <% cardClass = 'review-card review-flagged'; %>
+                <% } %>
+
+                <div class="<%= cardClass %>" id="review-<%= review.id %>">
+                    <% if (review.flag_count > 0) { %>
+                        <% let suffix = 's'; %>
+                        <% if (review.flag_count === 1) { %>
+                            <% suffix = ''; %>
+                        <% } %>
+                        <span class="flag-badge">Reported by <%= review.flag_count %> user<%= suffix %></span>
+                    <% } %>
+
+                    <img src="<%= review.game_image %>" alt="<%= review.game_name %>">
+                    <div class="review-info">
+                        <span><%= review.username %></span>
+                        <h3><%= review.game_name %></h3>
+                        <p><%= review.text %></p>
+                        <span>Rating: <%= review.rating %>/5</span>
+                    </div>
+                    <div class="review-actions">
+                        <button class="btn-remove" data-id="<%= review.id %>">Remove Review</button>
+                    </div>
+                </div>
+            <% }) %>
+        </div>
+    <% } %>
+</section>
+
+<script src="/js/dashboard.js"></script>

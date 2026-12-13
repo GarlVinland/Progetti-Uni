@@ -1,0 +1,23 @@
+<main class="container">
+    <div class="profile-card">
+        <h2>Account Profile</h2>
+        <p>Manage your public username.</p>
+
+        <form id="profile-form">
+            <div class="form-group">
+                <label>Email (not editable):</label>
+                <input type="text" value="<%= user.mail %>" disabled>
+            </div>
+            
+            <div class="form-group">
+                <label for="username">Public Username:</label>
+                <input type="text" id="username" name="username" value="<%= user.username || '' %>" required>
+            </div>
+
+            <button type="submit" class="btn-info">Save Changes</button>
+            <p id="profile-message" class="card-message"></p>
+        </form>
+    </div>
+</main>
+
+<script src="/js/profile.js"></script>

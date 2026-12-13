@@ -1,0 +1,73 @@
+<section class="library">
+    <h1>My Library</h1>
+
+    <div class="create-playlist">
+        <input type="text" id="playlist-name" placeholder="New playlist name..." maxlength="30">
+        <button id="btn-create-playlist">+ Create Playlist</button>
+    </div>
+    <p id="playlist-message" class="hidden"></p>
+
+    <% if (playlists.length === 0) { %>
+        <p class="empty-message">No playlists yet. Create one!</p>
+    <% } else { %>
+        <div class="playlists-container">
+            <% playlists.forEach(playlist => { %>
+                <div class="playlist-card" id="playlist-<%= playlist.id %>">
+
+                    <div class="playlist-header">
+                        <h2><%= playlist.name %></h2>
+                        <button class="btn-delete-playlist" data-id="<%= playlist.id %>">Delete</button>
+                    </div>
+
+                    <% if (playlist.games.length === 0) { %>
+                        <p class="empty-message">No games in this playlist.</p>
+                    <% } else { %>
+                        <div class="games-grid">
+                            <% playlist.games.forEach(game => { %>
+                                <div class="game-card" 
+                                    id="pgame-<%= playlist.id %>-<%= game.game_id %>"
+                                    data-game-id="<%= game.game_id %>"
+                                    data-name="<%= game.game_name %>"
+                                    data-image="<%= game.game_image || '' %>"
+                                    data-released="<%= game.released  || ''%>"
+                                    data-summary="<%= game.summary  || ''%>"
+                                    data-platforms="<%= game.platforms || '[]' %>" >                                      
+                                    
+                                    <img src="<%= game.game_image || '' %>" alt="<%= game.game_name %>">
+                                    <div class="game-info">
+                                        <span><%= game.game_name %></span>
+                                    </div>
+                                    <div class="game-buttons buttons-column">
+
+                                        <button class="btn-info"
+                                            data-game-id="<%= game.game_id %>"
+                                            data-name="<%= game.game_name %>"
+                                            data-image="<%= game.game_image || '' %>"
+                                            data-released="<%= game.released || '' %>"
+                                            data-summary="<%= game.summary || '' %>"
+                                            data-platforms="<%= game.platforms || '[]' %>" >Info                                  
+                                        </button>
+
+
+                                        <button class="btn-review"
+                                            data-game-id="<%= game.game_id %>"
+                                            data-name="<%= game.game_name %>"
+                                            data-image="<%= game.game_image || '' %>">Review
+                                        </button>
+                                        <button class="btn-remove"
+                                            data-playlist-id="<%= playlist.id %>"
+                                            data-game-id="<%= game.game_id %>">Remove
+                                        </button>
+                                    </div>
+                                </div>
+                            <% }) %>
+                        </div>
+                    <% } %>
+
+                </div>
+            <% }) %>
+        </div>
+    <% } %>
+
+    <script src="/js/library.js"></script>
+</section>

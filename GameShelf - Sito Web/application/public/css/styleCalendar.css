@@ -1,0 +1,134 @@
+.release-calendar-section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.release-day {
+    margin-bottom: 1.5rem;
+}
+
+.release-day-title {
+    margin-bottom: 0.5rem;
+}
+
+.release-day-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.release-day-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 16px;
+}
+
+.release-card {
+    position: relative;
+    display: block;
+    width: 100%;
+    padding: 0;
+    background: #111;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    text-align: left;
+    color: inherit;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.release-card:hover,
+.release-card:focus-visible {
+    transform: translateY(-4px);
+    border-color: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+    outline: none;
+}
+
+.release-card img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.release-card:hover img {
+    transform: scale(1.05);
+    filter: brightness(0.8);
+}
+
+.release-card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0) 55%);
+    pointer-events: none;
+}
+
+.release-card-name {
+    position: absolute;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    z-index: 1;
+    font-size: 0.9rem;
+    font-weight: 600;
+    line-height: 1.25;
+    color: #fff;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.release-day {
+    margin-bottom: 2rem;
+}
+
+.release-day-title {
+    font-size: 1rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    opacity: 0.8;
+    padding-bottom: 6px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+@media (max-width: 500px) {
+    .release-day-row {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+}
+
+.release-empty {
+    text-align: center;
+    opacity: 0.7;
+}
+
+
+.release-months {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+    margin-bottom: 1rem;
+}
+
+.release-month-btn {
+    flex: 0 0 auto;
+    padding: 6px 12px;
+    background: none;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    cursor: pointer;
+    color: inherit;
+}
+
+.release-month-btn.active {
+    font-weight: bold;
+    opacity: 1;
+    border-width: 2px;
+}

@@ -1,0 +1,35 @@
+<main class="container">
+    <div class="back-container">
+        <a href="/reviews" class="btn-info">&larr; Back to Games List</a>
+    </div>
+    
+    <h2>Reviews for <%= gameName %></h2>
+
+    <% if (!reviews || reviews.length === 0) { %>
+        <p>No reviews found for this game.</p>
+    <% } else { %>
+        <div class="reviews-list">
+            <% reviews.forEach(review => { %>
+                <div class="review-card">
+                    <div class="review-info">
+                        <strong><%= review.username %></strong>
+                        <span> - <%= review.rating %>/5</span>
+                        <p class="review-text"><%= review.text %></p>
+                    </div>
+                    
+                    <% if (user && user.id !== review.user_id) { %>
+                        <div class="review-actions">
+                            <% if (review.flagged_by_me) { %>
+                                <button class="btn-flag" data-id="<%= review.id %>" disabled>Reported</button>
+                            <% } else { %>
+                                <button class="btn-flag" data-id="<%= review.id %>">Report</button>
+                            <% } %>
+                        </div>
+                    <% } %>
+                </div>
+            <% }) %>
+        </div>
+    <% } %>
+</main>
+
+<script src="/js/rev_single_game.js"></script>

@@ -1,0 +1,98 @@
+/* profilo */
+
+.profile-card {
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 12px;
+    background-color: var(--card-bg, #ffffff);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    border: 1px solid var(--border-color, #eaeaea);
+    text-align: center;
+}
+
+.profile-card h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 28px;
+}
+
+.profile-card p {
+    font-family: 'Inter', sans-serif;
+    color: #666;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+.form-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #333;
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.1);
+}
+
+.form-group input:disabled {
+    background-color: #f8f9fa;
+    color: #888;
+    cursor: not-allowed;
+    border-color: #e9ecef;
+}
+
+.profile-card .btn-info {
+    width: 100%;
+    padding: 14px;
+    background-color: #1a1a1a;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    margin-top: 10px;
+}
+
+.profile-card .btn-info:hover {
+    background-color: #333;
+}
+
+.card-message {
+    margin-top: 15px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    min-height: 20px;
+}
+
+.message-success {
+    color: #28a745;
+}
+
+.message-error {
+    color: #dc3545;
+}

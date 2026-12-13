@@ -1,0 +1,59 @@
+.about{
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+    color: white;
+}
+
+.about h1{
+    color: white;
+    margin-bottom: 8px;
+}
+
+.about h2{
+    color: #aaa;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-top: 28px;
+    margin-bottom: 4px;
+}
+
+.about p{
+    color: #ccc;
+    line-height: 1.6;
+    margin: 0 0 8px 0;
+}
+
+.about a {
+    color: #7ab3f5;
+    text-decoration: underline;
+}
+
+.about a:hover {
+    color: #a8ceff;
+}
+
+.btn-submit {
+    padding: 10px 24px;
+    border-radius: 25px;
+    border: none;
+    background: rgba(44, 82, 130, 0.7);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-submit:hover {
+    background: rgba(44, 82, 130, 0.9);
+}
+
+.hidden {
+    display: none;
+}
+
+#form-response p {
+    color: #38a169;
+    font-size: 1.1rem;
+}

@@ -1,0 +1,28 @@
+{
+  "name": "progetto-gameshelf---page",
+  "version": "1.0.0",
+  "description": "",
+  "main": "application/server.js",
+  "scripts": {
+    "start": "node application/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines":{
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "ejs": "^5.0.2",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "node": "^24.15.0",
+    "page": "^1.11.6",
+    "passport": "^0.7.0",
+    "passport-local": "^1.0.0",
+    "sqlite3": "^6.0.1"
+  }
+}

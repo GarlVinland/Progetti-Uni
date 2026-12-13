@@ -1,0 +1,95 @@
+/*recensioni*/
+.review-section {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+textarea#review-text {
+    width: 100%;
+    height: 130px;
+    margin: 15px 0;
+    padding: 12px;
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+    outline: none;
+    font-family: var(--font-body);
+}
+
+.rating-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.rating-group input {
+    width: 80px;
+    padding: 8px;
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-light);
+    border-radius: 8px;
+}
+
+.btn-send {
+    background-color: var(--btn-dark);
+    color: #ffffff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-cancel {
+    display: inline-block;
+    margin-left: 12px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.back-container {
+    margin-bottom: 20px;
+}
+
+.review-card {
+    margin-bottom: 15px;
+    padding: 15px;
+    border: 1px solid var(--border-light);
+    border-radius: 8px;
+}
+
+.review-text {
+    margin-top: 10px;
+}
+
+.review-actions {
+    margin-top: 10px;
+}
+
+.game-buttons a.btn-info, 
+.btn-info {
+    text-decoration: none;
+}
+
+.btn-flag {
+    background-color: transparent;
+    color: var(--text-secondary);
+    border: 1px solid var(--border-light);
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-flag:hover:not(:disabled) {
+    border-color: var(--btn-dark);
+    color: var(--btn-dark);
+}
+
+.btn-flag:disabled,
+.btn-flag.flagged {
+    opacity: 0.6;
+    cursor: default;
+}

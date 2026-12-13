@@ -1,0 +1,57 @@
+<div class="game-info-container">
+    <button id="btn-back-search" class="btn-secondary">Back</button>
+
+    <div id="game-detail-card" class="game-detail-card">
+        <div class="detail-header">
+
+            <div class="detail-cover-container">
+                <img id="detail-cover-img" src="/images/no-cover.png" alt="Cover" class="detail-cover">
+                
+                <div id="playlist-section-container" class="playlist-section hidden">
+                    <div class="game-buttons">
+                        <button id="btn-add-playlist-detail" class="btn-playlist">+ Add to playlist</button>
+                        <div id="detail-playlist-dropdown" class="playlist-dropdown hidden"></div>
+                    </div>
+                    <div id="detail-card-message" class="card-message"></div>
+                </div>
+            </div>
+
+            <div class="detail-text">
+                <h1 id="detail-title">Loading...</h1>
+                <div class="detail-platforms">
+                    <strong>Platforms:</strong> 
+                    <span id="detail-platforms-list">N/D</span>
+                </div>
+
+                <div id="price-widget-container" class="price-widget hidden">
+                    <div class="price-widget-header">
+                        <span class="price-badge">Prices</span>
+                        <span id="price-historical-low" class="price-low">Lowest price: --</span>
+                    </div>
+                    <div class="price-widget-body">
+                        <div class="price-current">
+                            <span class="price-label">Best price:</span>
+                            <span id="price-current-value" class="price-amount">-- €</span>
+                            <span id="price-store-name" class="price-store">on</span>
+                        </div>
+                        <a id="price-deal-link" href="#" target="_blank" rel="noopener" class="btn-deal">Show deal</a>
+                    </div>
+                </div>
+
+                <div class="detail-summary">
+                    <h2>Description</h2>
+                    <p id="detail-summary-text">Loading description</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="recommended-section">
+        <h2>Recommended games</h2>
+        <div id="recommended-games-list" class="recommended-grid">
+            <p class="empty-message">Loading recommended</p>
+        </div>
+    </div>
+</div>
+
+<script src="/js/gameinfo.js"></script>

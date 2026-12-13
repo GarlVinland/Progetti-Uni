@@ -1,0 +1,97 @@
+
+/* body */
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* parte superiore */
+.navbar{
+    background-color: #333;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    justify-content: space-between; 
+     flex-wrap: nowrap;
+}
+
+/* per i tag con a */
+.navbar a{
+    color: white;
+    text-decoration: none;
+}
+
+/* barra di ricerca */
+.navbar input{
+    color: #333;
+    background-color: #fff;
+    text-decoration: none;
+}
+
+/* bottone per cercare */
+.navbar button{
+    background: #777;
+    color: white;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* parte centrale navbar */
+.nav-center{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* gruppo per cerca */
+.search-group{
+    display: flex;
+    gap: 8px;
+}
+
+#gameName{
+    padding: 6px;
+    border-radius: 20px;
+    border: none;
+    background: #555;
+    color: white;
+    font-size: 0.9rem;
+    outline: none;
+    width: 200px;
+    transition: background 0.2s;
+}
+
+/* parte centrale */
+.main-content{
+    flex: 1;
+    padding: 50px;
+    text-align: center;
+    background-color: #3a3a3a;
+}
+
+
+/* parte inferiore */
+.footer{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px 20px;
+}
+
+.message-success {
+    color: #38a169;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+.message-error {
+    color: #e53e3e;
+    padding: 8px;
+    border-radius: 5px;
+}

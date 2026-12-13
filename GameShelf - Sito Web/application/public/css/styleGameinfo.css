@@ -1,0 +1,318 @@
+.game-info-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Torna ai risultati*/
+#btn-back-search {
+    align-self: flex-start;
+    background-color: transparent;
+    color: var(--text-primary);
+    border: 1px solid var(--border-light);
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.88rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#btn-back-search:hover {
+    background-color: #eae7db;
+    transform: translateX(-3px);
+}
+
+/* Scheda Gioco Dettagli */
+.game-detail-card {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.detail-cover {
+    width: 260px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 16px; 
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+.detail-text h1 {
+    font-size: 2.4rem;
+    margin-bottom: 8px;
+}
+
+.detail-platforms {
+    color: var(--text-secondary);
+    margin-bottom: 20px;
+}
+
+.detail-summary h2 {
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+}
+
+/* Sezione Consigliati */
+.recommended-section {
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid var(--border-light);
+}
+
+.recommended-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); 
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.recommended-card {
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-light);
+    border-radius: 14px;
+    padding: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.recommended-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.06);
+}
+
+.recommended-card img {
+    width: 100%;
+    height: 180px; 
+    object-fit: cover;
+    border-radius: 10px; 
+    margin-bottom: 8px;
+}
+
+.recommended-card h4 {
+    font-family: var(--font-heading);
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.recommended-card p {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+
+/* dropdown*/
+.playlist-section {
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid var(--border-light);
+    position: relative;
+}
+
+.playlist-section h3 {
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.game-buttons {
+    position: relative;
+    display: inline-block;
+}
+
+/* Pulsante principale + Aggiungi a una Playlist */
+.btn-playlist {
+    background-color: var(--btn-dark);
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: transform 0.15s, opacity 0.2s;
+}
+
+.btn-playlist:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+/* Menu a tendina per la selezione della playlist */
+.playlist-dropdown {
+    position: absolute;
+    top: 110%;
+    left: 0;
+    z-index: 100;
+    min-width: 240px;
+    background-color: #ffffff;
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    padding: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+/* Bottoni delle singole playlist nel menu */
+.btn-select-playlist-detail {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    border: 1px solid var(--border-light);
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.88rem;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.btn-select-playlist-detail:hover {
+    background-color: #eae7db;
+    border-color: var(--text-primary);
+}
+
+/* Messaggio di conferma/errore sotto il bottone */
+#detail-card-message {
+    margin-top: 12px;
+    font-size: 0.88rem;
+    display: inline-block;
+}
+
+
+/* prezzi*/
+.detail-header {
+    display: flex;
+    gap: 35px;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.detail-cover-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 260px;
+    flex-shrink: 0;
+}
+
+.detail-cover {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.detail-text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+.price-widget {
+    background-color: #ffffff;
+    border: 1px solid var(--border-light);
+    border-radius: 14px;
+    padding: 16px 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    margin: 10px 0;
+}
+
+.price-widget-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed var(--border-light);
+}
+
+.price-badge {
+    background-color: var(--accent-lime, #d4f136);
+    color: var(--text-primary);
+    font-weight: 700;
+    font-size: 0.78rem;
+    padding: 4px 10px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.price-low {
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    font-weight: 600;
+}
+
+.price-widget-body {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price-current {
+    display: flex;
+    flex-direction: column;
+}
+
+.price-label {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.price-amount {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    font-family: var(--font-heading);
+}
+
+.price-store {
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    font-weight: 600;
+}
+
+.btn-deal {
+    background-color: var(--btn-dark);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    transition: opacity 0.2s, transform 0.15s;
+}
+
+.btn-deal:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+
+/*----------------------------------responsive-------------------------*/
+@media (max-width: 768px) {
+    .detail-header {
+        flex-direction: column;
+        align-items: center;
+    }
+    .detail-cover-container {
+        width: 100%;
+        max-width: 260px;
+    }
+}
+
+@media (max-width: 768px) {
+    .game-detail-card { flex-direction: column; align-items: center; text-align: center; }
+}

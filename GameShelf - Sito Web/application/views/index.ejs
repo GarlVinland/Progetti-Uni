@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="/css/styleHome.css">
+    <link rel="stylesheet" href="/css/styleDashboard.css">
+    <link rel="stylesheet" href="/css/styleGameinfo.css">
+    <link rel="stylesheet" href="/css/styleLibrary.css">
+    <link rel="stylesheet" href="/css/styleReview.css">
+    <link rel="stylesheet" href="/css/styleSearch.css">
+    <link rel="stylesheet" href="/css/styleSign.css">
+    <link rel="stylesheet" href="/css/styleProfile.css">
+    <link rel="stylesheet" href="/css/styleCalendar.css">
+
+    <title>GameShelf</title>
+</head>
+<body>
+    <!-- Navbar generale -->
+        <nav class="navbar">
+
+            <!-- Navbar dx -->
+            <div class="nav-right">
+                <a href="/home">GameShelf</a>
+            </div>
+
+            <!-- Navbar center -->
+            <div class="nav-center">
+                <a href="/about">About</a>
+                <a href="/library">Library</a>
+                <a href="/reviews">Reviews</a>
+
+
+                <!-- Navbar search -->
+                <div class="search-group">
+                    <input type="text" id="gameName" placeholder="Enter game name">
+                    <button id="searchGame">Search</button> 
+                </div>
+
+            </div>
+
+            <!-- Navbar sx -->
+            <div class="nav-left">
+                <% if(user) { %>
+                    <span> <%= user.mail %> </span>
+                    <a href="/profile">Profile</a>
+                    <% if(user.role === 'admin') { %>
+                        <a href="/dashboard">Dashboard</a>
+                    <% } %>
+                    <button id="btn_logout">Logout</button>
+                <% } else { %>
+                    <a href="/signin">Sign in</a>
+                <% } %>
+            </div>
+
+
+        </nav>
+
+        <!-- Parte centrale-->
+        <div class="main-content" id="content-area">
+            <!-- qui dove carico dinamicamente i giochi da visualizzare e le pagine-->
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+           © 2026 GameShelf. All rights reserved.
+        </footer>
+
+        <!-- Script js-->
+        <script src="/js/navbar.js"></script>
+        <script type="module" src="/js/router.js"></script>        
+</body>
+</html>

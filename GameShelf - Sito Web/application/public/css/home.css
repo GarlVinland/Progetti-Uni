@@ -1,0 +1,58 @@
+.home {
+    padding: 20px;
+}
+
+.reviews-section {
+    padding: 0 20px 20px 20px;
+}
+
+.reviews-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 16px;
+    padding: 20px;
+}
+
+.review-card {
+    background: #1e1e1e;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.review-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.review-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.review-info {
+    padding: 12px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.review-info h3 {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.review-info p {
+    font-size: 0.85rem;
+    color: #aaa;
+}
+
+.review-info span {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #f6c90e;
+}

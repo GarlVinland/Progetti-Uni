@@ -1,0 +1,46 @@
+<section class="search-results">
+    <h2>Results for "<%= query %>"</h2>
+
+    <% if (games.length === 0) { %>
+        <p>No game found.</p>
+    <% } else { %>
+        <div class="games-grid">
+            <% games.forEach(game => { %>
+                <div class="game-card"
+                    data-id="<%= game.id %>"
+                    data-name="<%= game.name %>"
+                    data-image="<%= game.background_image %>"
+                    data-released="<%= game.released %>"
+                    data-summary="<%= game.summary || '' %>"
+                    data-platforms="<%= (game.platforms || []).join(', ') %>"
+                >
+                    <img src="<%= game.background_image %>" alt="<%= game.name %>" class="game-click-details">
+                    <div class="game-info">
+                        <span class="game-click-details"><%= game.name %></span>
+                        <p class="game-click-details"><%= game.released %></p>
+                    </div>
+
+                    <button class="btn-info">More info</button>
+                    <% if(user) { %>
+                        <div class="game-buttons">
+                            
+                            
+
+                            <button class="btn-add-to-playlist"
+                                data-game-id="<%= game.id %>"
+                                data-name="<%= game.name %>"
+                                data-image="<%= game.background_image %>">+ Add
+                            </button>
+                            <div class="playlist-dropdown hidden"></div>
+                        </div>
+                    <% } %>
+                    <div class="card-message"></div>
+                </div>
+            <% }) %>
+            
+        </div>
+        
+    <% } %>
+</section>
+
+<script src="/js/search.js"></script>
